@@ -1,0 +1,116 @@
+{
+  "orders": [
+    {
+      "id": "4001",
+      "description": "Pump seal replacement",
+      "equipment": "Cooling Water Pump P-101",
+      "priority": "High",
+      "material": "SEAL-01",
+      "materialName": "Mechanical Seal 40mm",
+      "plant": "1010",
+      "requiredQty": 2,
+      "repairDate": "2027-01-08"
+    },
+    {
+      "id": "4002",
+      "description": "Conveyor bearing service",
+      "equipment": "Packing Conveyor C-205",
+      "priority": "Medium",
+      "material": "BRG-02",
+      "materialName": "Ball Bearing 6205",
+      "plant": "1010",
+      "requiredQty": 4,
+      "repairDate": "2027-01-07"
+    },
+    {
+      "id": "4003",
+      "description": "Compressor filter change",
+      "equipment": "Air Compressor AC-03",
+      "priority": "Medium",
+      "material": "FLT-03",
+      "materialName": "Air Intake Filter",
+      "plant": "1010",
+      "requiredQty": 3,
+      "repairDate": "2027-01-12"
+    },
+    {
+      "id": "4004",
+      "description": "Motor belt replacement",
+      "equipment": "Mixer Motor M-310",
+      "priority": "High",
+      "material": "BLT-04",
+      "materialName": "Drive V-Belt B52",
+      "plant": "1010",
+      "requiredQty": 2,
+      "repairDate": "2027-01-07"
+    }
+  ],
+  "stock": [
+    {
+      "id": "SEAL-01",
+      "materialName": "Mechanical Seal 40mm",
+      "plant": "1010",
+      "stockQty": 0,
+      "unit": "EA"
+    },
+    {
+      "id": "BRG-02",
+      "materialName": "Ball Bearing 6205",
+      "plant": "1010",
+      "stockQty": 10,
+      "unit": "EA"
+    },
+    {
+      "id": "FLT-03",
+      "materialName": "Air Intake Filter",
+      "plant": "1010",
+      "stockQty": 1,
+      "unit": "EA"
+    },
+    {
+      "id": "BLT-04",
+      "materialName": "Drive V-Belt B52",
+      "plant": "1010",
+      "stockQty": 1,
+      "unit": "EA"
+    }
+  ],
+  "purchaseorders": [
+    {
+      "id": "SEAL-01",
+      "plant": "1010",
+      "poNumber": "PO-5001",
+      "poQty": 10,
+      "deliveryDate": "2027-01-11",
+      "supplier": "ABC Seals",
+      "supplierEmail": "sales@abcseals.example"
+    },
+    {
+      "id": "BRG-02",
+      "plant": "1010",
+      "poNumber": "PO-5002",
+      "poQty": 20,
+      "deliveryDate": "2027-01-15",
+      "supplier": "Prime Bearings",
+      "supplierEmail": "orders@primebearings.example"
+    },
+    {
+      "id": "FLT-03",
+      "plant": "1010",
+      "poNumber": "PO-5003",
+      "poQty": 12,
+      "deliveryDate": "2027-01-05",
+      "supplier": "CleanFlow Filters",
+      "supplierEmail": "support@cleanflow.example"
+    },
+    {
+      "id": "BLT-04",
+      "plant": "1010",
+      "poNumber": "PO-5004",
+      "poQty": 6,
+      "deliveryDate": "2027-01-20",
+      "supplier": "Delta Belts",
+      "supplierEmail": "service@deltabelts.example"
+    }
+  ]
+}
