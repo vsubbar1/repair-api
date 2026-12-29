@@ -1,0 +1,171 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Repair Readiness API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/orders/{orderNumber}.json": {
+      "get": {
+        "operationId": "getOrder",
+        "summary": "Get maintenance order",
+        "parameters": [
+          {
+            "name": "orderNumber",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "equipment": {
+                      "type": "string"
+                    },
+                    "priority": {
+                      "type": "string"
+                    },
+                    "material": {
+                      "type": "string"
+                    },
+                    "materialName": {
+                      "type": "string"
+                    },
+                    "plant": {
+                      "type": "string"
+                    },
+                    "requiredQty": {
+                      "type": "integer"
+                    },
+                    "repairDate": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found"
+          }
+        }
+      }
+    },
+    "/stock/{material}.json": {
+      "get": {
+        "operationId": "getStock",
+        "summary": "Get material stock",
+        "parameters": [
+          {
+            "name": "material",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "materialName": {
+                      "type": "string"
+                    },
+                    "plant": {
+                      "type": "string"
+                    },
+                    "stockQty": {
+                      "type": "integer"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found"
+          }
+        }
+      }
+    },
+    "/purchaseorders/{material}.json": {
+      "get": {
+        "operationId": "getPurchaseOrder",
+        "summary": "Get incoming purchase order",
+        "parameters": [
+          {
+            "name": "material",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "plant": {
+                      "type": "string"
+                    },
+                    "poNumber": {
+                      "type": "string"
+                    },
+                    "poQty": {
+                      "type": "integer"
+                    },
+                    "deliveryDate": {
+                      "type": "string"
+                    },
+                    "supplier": {
+                      "type": "string"
+                    },
+                    "supplierEmail": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found"
+          }
+        }
+      }
+    }
+  }
+}
