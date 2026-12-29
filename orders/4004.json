@@ -1,0 +1,11 @@
+{
+  "id": "4004",
+  "description": "Motor belt replacement",
+  "equipment": "Mixer Motor M-310",
+  "priority": "High",
+  "material": "BLT-04",
+  "materialName": "Drive V-Belt B52",
+  "plant": "1010",
+  "requiredQty": 2,
+  "repairDate": "2027-01-07"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "FLT-03",
+  "plant": "1010",
+  "poNumber": "PO-5003",
+  "poQty": 12,
+  "deliveryDate": "2027-01-05",
+  "supplier": "CleanFlow Filters",
+  "supplierEmail": "support@cleanflow.example"
+}

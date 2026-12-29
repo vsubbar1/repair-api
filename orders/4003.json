@@ -1,0 +1,11 @@
+{
+  "id": "4003",
+  "description": "Compressor filter change",
+  "equipment": "Air Compressor AC-03",
+  "priority": "Medium",
+  "material": "FLT-03",
+  "materialName": "Air Intake Filter",
+  "plant": "1010",
+  "requiredQty": 3,
+  "repairDate": "2027-01-12"
+}

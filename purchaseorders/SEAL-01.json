@@ -1,0 +1,9 @@
+{
+  "id": "SEAL-01",
+  "plant": "1010",
+  "poNumber": "PO-5001",
+  "poQty": 10,
+  "deliveryDate": "2027-01-11",
+  "supplier": "ABC Seals",
+  "supplierEmail": "sales@abcseals.example"
+}

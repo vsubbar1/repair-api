@@ -1,0 +1,9 @@
+{
+  "id": "BLT-04",
+  "plant": "1010",
+  "poNumber": "PO-5004",
+  "poQty": 6,
+  "deliveryDate": "2027-01-20",
+  "supplier": "Delta Belts",
+  "supplierEmail": "service@deltabelts.example"
+}

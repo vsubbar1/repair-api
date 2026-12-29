@@ -1,0 +1,9 @@
+{
+  "id": "BRG-02",
+  "plant": "1010",
+  "poNumber": "PO-5002",
+  "poQty": 20,
+  "deliveryDate": "2027-01-15",
+  "supplier": "Prime Bearings",
+  "supplierEmail": "orders@primebearings.example"
+}

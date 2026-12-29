@@ -1,0 +1,11 @@
+{
+  "id": "4001",
+  "description": "Pump seal replacement",
+  "equipment": "Cooling Water Pump P-101",
+  "priority": "High",
+  "material": "SEAL-01",
+  "materialName": "Mechanical Seal 40mm",
+  "plant": "1010",
+  "requiredQty": 2,
+  "repairDate": "2027-01-08"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4002",
+  "description": "Conveyor bearing service",
+  "equipment": "Packing Conveyor C-205",
+  "priority": "Medium",
+  "material": "BRG-02",
+  "materialName": "Ball Bearing 6205",
+  "plant": "1010",
+  "requiredQty": 4,
+  "repairDate": "2027-01-07"
+}
